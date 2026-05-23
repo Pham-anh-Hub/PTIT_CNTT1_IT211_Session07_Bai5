@@ -1,0 +1,25 @@
+Phần 1 -Thiết kế luồng
+Trình bày sơ đồ phân lớp xử lý.
+1.1. Tầng Controller làm gì?
+    - Controller chỉ:
+      + nhận request
+      + gọi service
+      + trả response
+    - KHÔNG chứa hay thực thi:
+      + validate
+      + log
+      + try catch
+Tầng AOP làm gì?
+    - Tầng AOP thưcj thi các nghiệp vụ:
+        + Logging Aspect
+            log request
+            log phương thức thực thi
+            log exception
+        + Validation Aspect
+            kiểm tra amount âm
+            kiểm tra ví ngắn
+        + Risk Aspect
+            tách logic kiểm duyệt giao dịch lớn
+Tầng Service làm gì?
+    Service phải cực kỳ sạch.
+    Service chỉ được giữ đúng dòng cập nhật giao dịch
